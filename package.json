@@ -1,0 +1,1 @@
+{"description":"AI는 왜 그 브랜드를 골랐을까? — GenRank 순위 탐험 대시보드","engines":{"node":">=18"},"name":"genrank-explorer","private":true,"scripts":{"dev":"node server.js","snapshot":"node scripts/fetch-snapshot.mjs"},"type":"module","version":"1.0.0"}
